@@ -20,3 +20,4 @@ li { margin: 2px 0; }
 .cols { display: flex; gap: 24px; }
 .cols > div { flex: 1; }
 .muted { color: #555; }
+.summary { margin: 10px 0 0; font-size: 10pt; color: #333; }

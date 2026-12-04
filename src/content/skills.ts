@@ -51,7 +51,6 @@ export const skills: SkillsContent = {
     { name: "CSS // HTML · React", level: "★★★" },
     { name: "Roblox Studio · Luau", level: "★★★" },
     { name: "Unity", level: "★★★★" },
-    { name: "Unreal Engine", level: "★★★" },
     { name: "C · devkitPro", level: "★" },
     { name: "Notion", level: "★★★★" },
     { name: "AI coding agents", level: "★★★★" },

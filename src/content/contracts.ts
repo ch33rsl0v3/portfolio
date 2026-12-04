@@ -44,9 +44,9 @@ export const contracts: Contract[] = [
         title: "[ Logo for Soccer Cards ]",
         tag: "Roblox · 2026",
         desc: {
-          en: "Timed to the FIFA World Cup 2026: Home recommendations exploded on the tournament's opening day. 1.2M peak DAU, 23M+ players, 7M Robux in 55 days, D1 ~20% at peak. Event title — closed after the final.",
+          en: "Timed to the 2026 World Cup: Home recommendations exploded on the tournament's opening day. 1.2M peak DAU, 23M+ players, 7M Robux in 55 days, D1 ~20% at peak. Event title — closed after the final.",
           ru: "Запуск под чемпионат мира по футболу 2026: в день открытия турнира рекомендации на главной взорвались. Пик 1.2M DAU, 23M+ игроков, 7M Robux за 55 дней, D1 ~20% на пике. Ивентовый тайтл — закрыт после финала.",
-          es: "Lanzado para el Mundial de la FIFA 2026: las recomendaciones en Home explotaron el día de la inauguración. Pico de 1.2M DAU, más de 23M jugadores, 7M Robux en 55 días, D1 ~20% en el pico. Título de evento — cerrado tras la final.",
+          es: "Lanzado para el Mundial 2026: las recomendaciones en Home explotaron el día de la inauguración. Pico de 1.2M DAU, más de 23M jugadores, 7M Robux en 55 días, D1 ~20% en el pico. Título de evento — cerrado tras la final.",
         },
       },
       {
