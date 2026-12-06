@@ -64,9 +64,9 @@ export const contracts: Contract[] = [
         tag: "Roblox · 2026",
         url: "https://www.roblox.com/games/117009372193021",
         desc: {
-          en: "Paid test, then ads off at the right moment — Home took over and grew DAU ~80× in 10 days: 97K peak DAU, 1.6M visits, 600K+ Robux.",
-          ru: "Платный тест, затем реклама выключена в нужный момент — главная подхватила и за 10 дней подняла DAU примерно в 80 раз: пик 97K DAU, 1.6M визитов, 600K+ Robux.",
-          es: "Prueba pagada y luego anuncios apagados en el momento justo — Home tomó el relevo y multiplicó el DAU ~80× en 10 días: pico de 97K DAU, 1.6M visitas, más de 600K Robux.",
+          en: "Paid test, then ads off at the right moment — Home took over and grew DAU ~80× in 10 days, from ~1.2K to a 97K peak; 1.6M visits, 600K+ Robux.",
+          ru: "Платный тест, затем реклама выключена в нужный момент — главная подхватила и за 10 дней подняла DAU примерно в 80 раз, с ~1.2K до пика 97K; 1.6M визитов, 600K+ Robux.",
+          es: "Prueba pagada y luego anuncios apagados en el momento justo — Home tomó el relevo y multiplicó el DAU ~80× en 10 días, de ~1.2K a un pico de 97K; 1.6M visitas, más de 600K Robux.",
         },
       },
       {
