@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>404 — Mark Redfield</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="/portfolio/favicon.ico">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@800;900&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  /* GitHub Pages serves this at any depth, so every URL here is absolute. */
+  html, body { margin: 0; height: 100%; }
+  body {
+    display: grid; place-items: center; text-align: center; padding: 24px; box-sizing: border-box;
+    background: url(/portfolio/assets/grime.png) 0 0 / 760px repeat, #26211d; background-blend-mode: multiply;
+    color: #ece2cd; font-family: "Inter Tight", Arial, sans-serif;
+  }
+  h1 { margin: 0; font-weight: 900; font-size: clamp(96px, 26vw, 300px); line-height: .8; letter-spacing: -0.07em; }
+  h1 span { color: #9e1f25; }
+  p { font: 14px/1.5 "Space Mono", monospace; margin: 22px 0 28px; opacity: .85; }
+  a { display: inline-block; background: #ece2cd; color: #131010; text-decoration: none; font-weight: 900; font-size: 15px;
+      padding: 11px 18px; border-radius: 6px; text-transform: uppercase; letter-spacing: -0.01em; }
+  a:hover { background: #9e1f25; color: #f4ecdd; }
+</style>
+</head>
+<body>
+  <main>
+    <h1>40<span>4</span></h1>
+    <p id="msg">This page fell off the stage.</p>
+    <a id="home" href="/portfolio/">Back to the light ↑</a>
+  </main>
+  <script>
+    if (/^\/portfolio\/ru(\/|$)/.test(location.pathname) || (navigator.language || "").startsWith("ru")) {
+      document.documentElement.lang = "ru";
+      document.getElementById("msg").textContent = "Эта страница упала со сцены.";
+      const h = document.getElementById("home"); h.textContent = "Обратно к свету ↑"; h.href = "/portfolio/ru/";
+    }
+  </script>
+</body>
+</html>
