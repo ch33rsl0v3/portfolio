@@ -102,7 +102,7 @@ export const ui = {
 export const sectionHeads = {
   skills: {
     title: { en: "Skills", ru: "Навыки", es: "Habilidades" },
-    subtitle: { en: "What I'm actually good at.", ru: "В чём я реально силён.", es: "En lo que de verdad soy bueno." },
+    subtitle: { en: "What I'm actually good at.", ru: "В чём я действительно силён.", es: "En lo que de verdad soy bueno." },
   },
   experience: {
     title: { en: "Experience · Contracts", ru: "Опыт · Контракты", es: "Experiencia · Contratos" },

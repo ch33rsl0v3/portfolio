@@ -16,13 +16,13 @@ export const contracts: Contract[] = [
     companyHref: "https://fazliddingames.com/",
     effective: {
       en: "Effective **May 2026** — **Present**",
-      ru: "Действителен с **мая 2026** — по **настоящее время**",
+      ru: "С **мая 2026** по **настоящее время**",
       es: "Vigente desde **may 2026** — **actualidad**",
     },
     terms: [
       {
         en: "Lead production across several concurrent titles, owning end-to-end delivery from concept and pre-production through launch and live ops while coordinating multiple teams in parallel. Set production standards, roadmaps, and resourcing across the portfolio, and grow studio capacity by sourcing, interviewing, and onboarding new hires. Drive each title's go-to-market - positioning, launch, and promotion - to maximize reach and retention at release.",
-        ru: "Веду продакшн нескольких тайтлов параллельно, отвечая за полный цикл — от концепта и пре-продакшна до релиза и live ops — и координируя сразу несколько команд. Задаю производственные стандарты, роадмапы и распределение ресурсов по всему портфелю, наращиваю мощность студии: ищу, собеседую и онбордю новых сотрудников. Веду go-to-market каждого тайтла — позиционирование, запуск и продвижение — чтобы максимизировать охват и удержание на релизе.",
+        ru: "Веду продакшн нескольких тайтлов параллельно, отвечая за полный цикл — от концепта и пре-продакшна до релиза и live ops — и координируя сразу несколько команд. Задаю производственные стандарты, роадмапы и распределение ресурсов по всему портфелю, расширяю команду студии: ищу, собеседую и ввожу в работу новых людей. Отвечаю за выход каждого тайтла на рынок — позиционирование, запуск и продвижение, — чтобы на релизе получить максимум охвата и удержания.",
         es: "Lidero la producción de varios títulos en paralelo, responsable de la entrega completa — desde concepto y pre-producción hasta lanzamiento y live ops — coordinando varios equipos a la vez. Defino estándares de producción, roadmaps y asignación de recursos en todo el portafolio, y amplío la capacidad del estudio buscando, entrevistando e incorporando nuevas contrataciones. Dirijo el go-to-market de cada título — posicionamiento, lanzamiento y promoción — para maximizar alcance y retención en el lanzamiento.",
       },
       {
@@ -36,7 +36,7 @@ export const contracts: Contract[] = [
       { label: { en: "Players", ru: "Игроков", es: "Jugadores" }, value: "25M+" },
       { label: { en: "Robux earned", ru: "Заработано R$", es: "Robux generados" }, value: "8M+" },
       { label: { en: "Launches", ru: "Запусков", es: "Lanzamientos" }, value: "50+" },
-      { label: { en: "Team", ru: "Команда", es: "Equipo" }, value: "15+" },
+      { label: { en: "Team led", ru: "Команда", es: "Equipo liderado" }, value: "15+" },
       { label: { en: "Took off", ru: "Взлетели", es: "Despegaron" }, value: "7" },
     ],
     projects: [
@@ -44,9 +44,9 @@ export const contracts: Contract[] = [
         title: "[ Logo for Soccer Cards ]",
         tag: "Roblox · 2026",
         desc: {
-          en: "Timed to the 2026 World Cup: Home recommendations exploded on the tournament's opening day. 1.2M peak DAU, 23M+ players, 7M Robux in 55 days, D1 ~20% at peak. Event title — closed after the final.",
-          ru: "Запуск под чемпионат мира по футболу 2026: в день открытия турнира рекомендации на главной взорвались. Пик 1.2M DAU, 23M+ игроков, 7M Robux за 55 дней, D1 ~20% на пике. Ивентовый тайтл — закрыт после финала.",
-          es: "Lanzado para el Mundial 2026: las recomendaciones en Home explotaron el día de la inauguración. Pico de 1.2M DAU, más de 23M jugadores, 7M Robux en 55 días, D1 ~20% en el pico. Título de evento — cerrado tras la final.",
+          en: "A logo quiz timed to the 2026 World Cup: Home recommendations exploded on the tournament's opening day. 1.2M peak DAU, 23M+ players, 7M Robux in 55 days, D1 ~20% at peak. Event title — closed after the final.",
+          ru: "Квиз «угадай логотип» под чемпионат мира по футболу 2026: в день открытия турнира рекомендации на главной взорвались. Пик 1.2M DAU, 23M+ игроков, 7M Robux за 55 дней, D1 ~20% на пике. Ивентовый тайтл — закрыт после финала.",
+          es: "Quiz de logos lanzado para el Mundial 2026: las recomendaciones en Home explotaron el día de la inauguración. Pico de 1.2M DAU, más de 23M jugadores, 7M Robux en 55 días, D1 ~20% en el pico. Título de evento — cerrado tras la final.",
         },
       },
       {
@@ -101,13 +101,13 @@ export const contracts: Contract[] = [
     companyHref: "https://www.velgames.com/",
     effective: {
       en: "Effective **Jun 2024** — **May 2026**",
-      ru: "Действителен с **июня 2024** — по **май 2026**",
+      ru: "С **июня 2024** по **май 2026**",
       es: "Vigente desde **jun 2024** — **may 2026**",
     },
     terms: [
       {
         en: "Led end-to-end production of live-service titles from concept and pre-production through launch and ongoing operation. Wrote GDDs, concept documents, and economy specs, and designed core loops, onboarding funnels, and live-ops calendars. Owned roadmaps, scope, and team resourcing across flagship cycles, using player-funnel and retention data to prioritize features and ship a steady cadence of live-ops content, events, and reward systems.",
-        ru: "Вёл продакшн live-service тайтлов полного цикла — от концепта и пре-продакшна до релиза и текущей эксплуатации. Писал GDD, концепт-документы и спеки экономики, проектировал основные лупы, онбординг-воронки и live-ops календари. Отвечал за роадмапы, скоуп и ресурсы команды на флагманских циклах, опираясь на данные по воронке игроков и ретеншну, чтобы приоритизировать фичи и стабильно выпускать live-ops контент, события и системы наград.",
+        ru: "Вёл продакшн live-service тайтлов полного цикла — от концепта и пре-продакшна до релиза и поддержки после него. Писал GDD, концепт-документы и спеки экономики, проектировал кор-лупы, онбординг-воронки и live-ops календари. Отвечал за роадмапы, скоуп и ресурсы команды на ключевых проектах, опираясь на данные по воронке игроков и ретеншну, чтобы приоритизировать фичи и стабильно выпускать live-ops контент, события и системы наград.",
         es: "Lideré la producción completa de títulos live-service desde concepto y pre-producción hasta el lanzamiento y la operación continua. Redacté GDDs, documentos de concepto y especificaciones de economía, y diseñé loops principales, embudos de onboarding y calendarios de live ops. Gestioné roadmaps, alcance y recursos del equipo en ciclos insignia, usando datos de embudo de jugadores y retención para priorizar funciones y entregar una cadencia constante de contenido de live ops, eventos y sistemas de recompensas.",
       },
     ],
@@ -135,9 +135,9 @@ export const contracts: Contract[] = [
         tag: "Roblox · 2026",
         url: "https://www.roblox.com/games/115394135656997/1-Speed-Wings-Escape",
         desc: {
-          en: "Owned end-to-end from concept to launch; a designed live-ops event lifted DAU +20% and drove the title's highest-grossing week. 1.08M peak DAU, 60M+ visits, 16M+ Robux.",
-          ru: "Вёл полностью от концепта до релиза; спроектированное live-ops событие подняло DAU на +20% и принесло самую кассовую неделю тайтла. Пик 1.08M DAU, 60M+ визитов, 16M+ Robux.",
-          es: "Lo dirigí de principio a fin desde el concepto hasta el lanzamiento; un evento de live ops diseñado elevó el DAU +20% e impulsó la semana de mayores ingresos del título. Pico de 1.08M DAU, más de 60M visitas, más de 16M Robux.",
+          en: "Owned end-to-end from concept to launch; a designed live-ops event lifted DAU +20% and drove the title's highest-grossing week. 1.08M peak DAU, 38M+ players (60M+ visits), 15.7M Robux.",
+          ru: "Вёл полностью от концепта до релиза; спроектированное live-ops событие подняло DAU на +20% и принесло самую кассовую неделю тайтла. Пик 1.08M DAU, 38M+ игроков (60M+ визитов), 15.7M Robux.",
+          es: "Lo dirigí de principio a fin desde el concepto hasta el lanzamiento; un evento de live ops diseñado elevó el DAU +20% e impulsó la semana de mayores ingresos del título. Pico de 1.08M DAU, más de 38M jugadores (60M+ visitas), 15.7M Robux.",
         },
       },
       {
@@ -145,14 +145,14 @@ export const contracts: Contract[] = [
         tag: "Roblox · 2026",
         url: "https://www.roblox.com/games/84332574190497/1-Wings-for-Brainrots",
         desc: {
-          en: "Led production from concept through soft launch and live ops on a rebuilt codebase. 1.6M peak DAU, 137M+ visits, 16M+ Robux; D1 ~20% at peak.",
-          ru: "Вёл продакшн от концепта до софт-лонча и live ops на перестроенной кодовой базе. Пик 1.6M DAU, 137M+ визитов, 16M+ Robux; D1 ~20% на пике.",
-          es: "Lideré la producción desde el concepto hasta el soft launch y live ops sobre una base de código reconstruida. Pico de 1.6M DAU, más de 137M visitas, más de 16M Robux; D1 ~20% en el pico.",
+          en: "Led production from concept through soft launch and live ops on a rebuilt codebase. 1.6M peak DAU, 91M+ players (137M+ visits), 16M+ Robux; D1 ~20% at peak.",
+          ru: "Вёл продакшн от концепта до софт-лонча и live ops на перестроенной кодовой базе. Пик 1.6M DAU, 91M+ игроков (137M+ визитов), 16M+ Robux; D1 ~20% на пике.",
+          es: "Lideré la producción desde el concepto hasta el soft launch y live ops sobre una base de código reconstruida. Pico de 1.6M DAU, más de 91M jugadores (137M+ visitas), más de 16M Robux; D1 ~20% en el pico.",
         },
       },
       {
         title: "[ Drive it! ]",
-        tag: "Roblox · 2026",
+        tag: "Roblox · 2024",
         url: "https://www.roblox.com/games/100831517378953/Drive-it",
         desc: {
           en: "Rebuilt the onboarding funnel and reworked level and death-screen design; D1 retention +14%.",

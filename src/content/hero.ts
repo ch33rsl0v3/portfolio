@@ -11,7 +11,7 @@ export const hero: HeroContent = {
   },
   role: {
     en: "**Game Producer & Game Designer** making games since 2023, shipping live titles end-to-end on Roblox: titles I produced peaked at 1.6M DAU and earned 50M+ Robux. Experienced in driving retention through data-informed design, running launches on analytics, managing 15+ people across parallel titles, and running live ops at scale.",
-    ru: "**Геймпродюсер и геймдизайнер**: делаю игры с 2023 года, запускаю живые тайтлы в Roblox от концепта до пострелизной поддержки — мои тайтлы доходили до 1.6M DAU и заработали 50M+ Robux. Гоняю ретеншн через дата-информированный дизайн, веду запуски на аналитике, управляю 15+ людьми на нескольких тайтлах параллельно и запускаю live ops на масштабе.",
+    ru: "**Геймпродюсер и геймдизайнер**: делаю игры с 2023 года, запускаю живые тайтлы в Roblox от концепта до пострелизной поддержки — мои тайтлы доходили до 1.6M DAU и заработали 50M+ Robux. Поднимаю удержание решениями на основе данных, веду запуски по аналитике, управляю 15+ людьми на нескольких тайтлах параллельно и веду live ops крупных проектов.",
     es: "**Productor y diseñador de videojuegos**: hago juegos desde 2023 y lanzo títulos en vivo en Roblox de principio a fin — los títulos que produje alcanzaron 1.6M DAU y generaron más de 50M Robux. Mejoro retención mediante diseño basado en datos, dirijo lanzamientos con analítica, gestiono a más de 15 personas en varios títulos a la vez y opero live ops a escala.",
   },
   stats: [
