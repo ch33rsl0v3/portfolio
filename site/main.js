@@ -5,18 +5,45 @@
   /* my games: arrows and counter; the track itself is native horizontal scroll */
   const track = document.querySelector(".slides"), pager = document.querySelector(".pager");
   if (track && pager) {
-    const n = track.children.length, out = pager.querySelector("span");
-    const step = () => track.children[1].offsetLeft - track.children[0].offsetLeft;
-    const now = () => Math.round(track.scrollLeft / step());
-    const go = i => track.scrollTo({ left: ((i + n) % n) * step(), behavior: reduced ? "auto" : "smooth" });
+    const slides = [...track.children], n = slides.length, out = pager.querySelector("span");
+    const max = () => track.scrollWidth - track.clientWidth;
+    const now = () => Math.round(track.scrollLeft / (max() || 1) * (n - 1));
+    const go = i => track.scrollTo({ left: ((i + n) % n) / (n - 1) * max(), behavior: reduced ? "auto" : "smooth" });
+    const mark = () => {
+      const i = now(), t = `${i + 1} / ${n}`;
+      if (out.textContent !== t) out.textContent = t;
+      slides.forEach((s, k) => s.classList.toggle("off", k !== i));
+    };
     const [prev, next] = pager.querySelectorAll("button");
     prev.addEventListener("click", () => go(now() - 1));
     next.addEventListener("click", () => go(now() + 1));
-    track.addEventListener("scroll", () => {
-      const t = `${now() + 1} / ${n}`;
-      if (out.textContent !== t) out.textContent = t;
-    }, { passive: true });
+    slides.forEach((s, k) => s.addEventListener("click", () => { if (s.classList.contains("off")) go(k); }));
+    track.addEventListener("scroll", mark, { passive: true });
+    mark();
   }
+
+  /* shipped games: the list unfolds and folds; without JS it is a plain <details> */
+  document.querySelectorAll("details").forEach(d => {
+    const fold = d.querySelector(".fold");
+    let anim;
+    d.querySelector("summary").addEventListener("click", e => {
+      if (reduced || !fold.animate) return;
+      e.preventDefault();
+      const opening = !d.open || d.classList.contains("closing");
+      const from = d.open ? fold.offsetHeight : 0;
+      if (anim) anim.cancel();
+      d.open = true;
+      d.classList.toggle("closing", !opening);
+      const full = fold.scrollHeight;
+      anim = fold.animate({ height: [from + "px", (opening ? full : 0) + "px"] }, { duration: 420, easing: "cubic-bezier(.2, .8, .2, 1)", fill: "forwards" });
+      if (opening) [...fold.querySelectorAll("li, .src")].forEach((el, i) =>
+        el.animate({ opacity: [0, 1], translate: ["0 14px", "0 0"] }, { duration: 380, delay: 60 + i * 70, easing: "ease-out", fill: "backwards" }));
+      anim.onfinish = () => {
+        if (!opening) { d.open = false; d.classList.remove("closing"); }
+        anim.cancel(); anim = null;
+      };
+    });
+  });
 
   /* looping previews play only while they are on screen */
   const io = new IntersectionObserver(es => es.forEach(e => {
