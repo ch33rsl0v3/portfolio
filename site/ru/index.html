@@ -67,11 +67,17 @@
         <button type="button" aria-label="Следующая игра"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4l8 8-8 8"/></svg></button>
       </div>
     </div>
-    <!-- One article.slide per game. Gameplay video: put <video controls preload="none" poster="..."> in place of the first picture. -->
+    <!-- One article.slide per game. The gameplay video sits in .clip, with a smaller file for phones. -->
     <div class="slides" tabindex="0" role="group" aria-label="Мои игры">
       <article class="slide">
         <div class="shots">
-          <img src="../assets/bb_giant.jpg" alt="Горящий гигант в цепях и двустволка">
+          <div class="clip">
+            <video muted loop playsinline preload="none" poster="../assets/bb_giant.jpg" aria-label="Both Barrels: видео геймплея">
+              <source src="../assets/bb_s.mp4" type="video/mp4" media="(max-width: 600px)">
+              <source src="../assets/bb.mp4" type="video/mp4">
+            </video>
+            <button class="snd" type="button" aria-label="Звук: Both Barrels" aria-pressed="false" data-on="Звук" data-off="Без звука">Звук</button>
+          </div>
           <img src="../assets/bb_widow.jpg" alt="Босс Вдова в паутине">
           <img src="../assets/bb_church.jpg" alt="Белая церковь на последнем этаже">
         </div>
@@ -89,7 +95,13 @@
       </article>
       <article class="slide">
         <div class="shots">
-          <img src="../assets/msa_boss.jpg" alt="Вивус против барабанщика на клетчатой сцене">
+          <div class="clip">
+            <video muted loop playsinline preload="none" poster="../assets/msa_boss.jpg" aria-label="Music. Strings. Action!: видео геймплея">
+              <source src="../assets/msa_s.mp4" type="video/mp4" media="(max-width: 600px)">
+              <source src="../assets/msa.mp4" type="video/mp4">
+            </video>
+            <button class="snd" type="button" aria-label="Звук: Music. Strings. Action!" aria-pressed="false" data-on="Звук" data-off="Без звука">Звук</button>
+          </div>
           <img src="../assets/msa_battle.jpg" alt="Бой: точное попадание в долю">
           <img src="../assets/msa_room.jpg" alt="Вивус в своей комнате">
         </div>

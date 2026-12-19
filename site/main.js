@@ -45,9 +45,28 @@
     });
   });
 
-  /* looping previews play only while they are on screen */
-  const io = new IntersectionObserver(es => es.forEach(e => {
-    if (e.isIntersecting && !reduced) e.target.play().catch(() => {}); else e.target.pause();
-  }), { rootMargin: "200px" });
-  document.querySelectorAll("video[loop]").forEach(v => io.observe(v));
+  /* videos play only while they are on screen and their slide is the current one */
+  const vids = [...document.querySelectorAll("video[loop]")], seen = new Set();
+  const sync = () => vids.forEach(v => {
+    const live = seen.has(v) && !v.closest(".slide.off");
+    if (!live) { v.pause(); if (!v.muted) sound(v, false); }
+    else if (v.paused && (!reduced || !v.muted)) v.play().catch(() => {});
+  });
+  function sound(v, on) {
+    const b = v.parentElement.querySelector(".snd");
+    v.muted = !on;
+    b.setAttribute("aria-pressed", on);
+    b.textContent = on ? b.dataset.off : b.dataset.on;
+    if (on) v.play().catch(() => {});
+  }
+  document.querySelectorAll(".clip").forEach(c => c.addEventListener("click", () => {
+    const v = c.querySelector("video");
+    if (!c.closest(".slide.off")) sound(v, v.muted);
+  }));
+  const io = new IntersectionObserver(es => {
+    es.forEach(e => seen[e.isIntersecting ? "add" : "delete"](e.target));
+    sync();
+  }, { threshold: .15 });
+  vids.forEach(v => io.observe(v));
+  if (track) new MutationObserver(sync).observe(track, { subtree: true, attributeFilter: ["class"] });
 })();

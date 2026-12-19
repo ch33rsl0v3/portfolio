@@ -67,11 +67,17 @@
         <button type="button" aria-label="Next game"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4l8 8-8 8"/></svg></button>
       </div>
     </div>
-    <!-- One article.slide per game. Gameplay video: put <video controls preload="none" poster="..."> in place of the first picture. -->
+    <!-- One article.slide per game. The gameplay video sits in .clip, with a smaller file for phones. -->
     <div class="slides" tabindex="0" role="group" aria-label="My games">
       <article class="slide">
         <div class="shots">
-          <img src="assets/bb_giant.jpg" alt="A chained giant on fire, seen over a double-barrel shotgun">
+          <div class="clip">
+            <video muted loop playsinline preload="none" poster="assets/bb_giant.jpg" aria-label="Both Barrels: gameplay video">
+              <source src="assets/bb_s.mp4" type="video/mp4" media="(max-width: 600px)">
+              <source src="assets/bb.mp4" type="video/mp4">
+            </video>
+            <button class="snd" type="button" aria-label="Sound: Both Barrels" aria-pressed="false" data-on="Sound" data-off="Mute">Sound</button>
+          </div>
           <img src="assets/bb_widow.jpg" alt="The Widow boss in her web">
           <img src="assets/bb_church.jpg" alt="The white church on the top floor">
         </div>
@@ -89,7 +95,13 @@
       </article>
       <article class="slide">
         <div class="shots">
-          <img src="assets/msa_boss.jpg" alt="Vivus faces a drummer on a checkered stage">
+          <div class="clip">
+            <video muted loop playsinline preload="none" poster="assets/msa_boss.jpg" aria-label="Music. Strings. Action!: gameplay video">
+              <source src="assets/msa_s.mp4" type="video/mp4" media="(max-width: 600px)">
+              <source src="assets/msa.mp4" type="video/mp4">
+            </video>
+            <button class="snd" type="button" aria-label="Sound: Music. Strings. Action!" aria-pressed="false" data-on="Sound" data-off="Mute">Sound</button>
+          </div>
           <img src="assets/msa_battle.jpg" alt="Battle: a perfect hit on the beat">
           <img src="assets/msa_room.jpg" alt="Vivus in his room">
         </div>
