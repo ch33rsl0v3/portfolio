@@ -50,7 +50,7 @@
         <a class="btn" href="resume_gd_en.pdf" target="_blank" rel="noopener">CV, 1 page</a>
         <a class="btn alt" href="mailto:notch33rsl0ve@gmail.com?subject=Hi%20Mark">Email me</a>
       </div>
-      <p class="hero-facts">In game development since 2023&nbsp;· remote or relocation&nbsp;· English C1</p>
+      <p class="hero-facts">In game development since 2023&nbsp;· remote or relocation</p>
       <nav class="socials" aria-label="Find me">
         <a href="https://t.me/ch33rsl0v3" target="_blank" rel="noopener me"><svg aria-hidden="true"><use href="#i-telegram"/></svg>Telegram</a>
         <a href="https://github.com/Ch33rsL0v3" target="_blank" rel="noopener me"><svg aria-hidden="true"><use href="#i-github"/></svg>GitHub</a>
@@ -59,18 +59,11 @@
   </section>
 
   <section class="s games" id="games">
-    <div class="games-head">
-      <h2>My games</h2>
-      <div class="pager">
-        <button type="button" aria-label="Previous game"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 4l-8 8 8 8"/></svg></button>
-        <span aria-live="polite">1 / 2</span>
-        <button type="button" aria-label="Next game"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4l8 8-8 8"/></svg></button>
-      </div>
-    </div>
-    <!-- One article.slide per game. The gameplay video sits in .clip, with a smaller file for phones. -->
-    <div class="slides" tabindex="0" role="group" aria-label="My games">
-      <article class="slide">
-        <div class="shots">
+    <h2>My games</h2>
+    <!-- One article.slide per game: data-name and data-left/right feed the previews at the sides. The video sits in .clip, with a smaller file for phones. -->
+    <div class="stage">
+      <div class="slides">
+        <article class="slide" data-name="Both Barrels" data-left="assets/bb_widow.jpg" data-right="assets/bb_church.jpg">
           <div class="clip">
             <video muted loop playsinline preload="none" poster="assets/bb_giant.jpg" aria-label="Both Barrels: gameplay video">
               <source src="assets/bb_s.mp4" type="video/mp4" media="(max-width: 600px)">
@@ -78,23 +71,13 @@
             </video>
             <button class="snd" type="button" aria-label="Sound: Both Barrels" aria-pressed="false" data-on="Sound" data-off="Mute">Sound</button>
           </div>
-          <img src="assets/bb_widow.jpg" alt="The Widow boss in her web">
-          <img src="assets/bb_church.jpg" alt="The white church on the top floor">
-        </div>
-        <div class="info">
-          <div>
-            <small>Unreal Engine 5 · personal project · 2026</small>
-            <h3>Both Barrels</h3>
-            <p class="tag">Every shot is a step higher.</p>
-          </div>
-          <div>
-            <p>A first-person roguelite shooter with no walking: recoil is the only way to move. Climb a four-floor tower, spend the blood of what you kill on upgrades, fight the Widow in her web. Fire, ice and lightning work on every creature. Game design, balance, art direction and production.</p>
-            <div class="btns"><span class="soon">itch.io, soon</span></div>
-          </div>
-        </div>
-      </article>
-      <article class="slide">
-        <div class="shots">
+          <small>Unreal Engine 5 · personal project · 2026</small>
+          <h3>Both Barrels</h3>
+          <p class="tag">Every shot is a step higher.</p>
+          <p>A first-person roguelite shooter with no walking: recoil is the only way to move. Climb a four-floor tower, spend the blood of what you kill on upgrades, fight the Widow in her web. Fire, ice and lightning work on every creature. Game design, balance, art direction and production.</p>
+          <div class="btns"><span class="soon">itch.io, soon</span></div>
+        </article>
+        <article class="slide" data-name="Music. Strings. Action!" data-left="assets/msa_battle.jpg" data-right="assets/msa_room.jpg">
           <div class="clip">
             <video muted loop playsinline preload="none" poster="assets/msa_boss.jpg" aria-label="Music. Strings. Action!: gameplay video">
               <source src="assets/msa_s.mp4" type="video/mp4" media="(max-width: 600px)">
@@ -102,21 +85,16 @@
             </video>
             <button class="snd" type="button" aria-label="Sound: Music. Strings. Action!" aria-pressed="false" data-on="Sound" data-off="Mute">Sound</button>
           </div>
-          <img src="assets/msa_battle.jpg" alt="Battle: a perfect hit on the beat">
-          <img src="assets/msa_room.jpg" alt="Vivus in his room">
-        </div>
-        <div class="info">
-          <div>
-            <small>Unity · in development · demo on request</small>
-            <h3>Music. Strings. Action!</h3>
-            <p class="tag">Hear your build.</p>
-          </div>
-          <div>
-            <p>A card rhythm roguelite on six strings. Vivus the mouse fights with a guitar: you play cards to the beat, and a perfect hit makes them stronger. I write, design and direct it.</p>
-            <div class="btns"><a class="btn" href="https://3303ajfa.github.io/Music.Strings.Action/" target="_blank" rel="noopener">Game site</a><span class="soon">Steam, soon</span></div>
-          </div>
-        </div>
-      </article>
+          <small>Unity · in development · demo on request</small>
+          <h3>Music. Strings. Action!</h3>
+          <p class="tag">Hear your build.</p>
+          <p>A card rhythm roguelite on six strings. Vivus the mouse fights with a guitar: you play cards to the beat, and a perfect hit makes them stronger. I write, design and direct it.</p>
+          <div class="btns"><a class="btn" href="https://3303ajfa.github.io/Music.Strings.Action/" target="_blank" rel="noopener">Game site</a><span class="soon">Steam, soon</span></div>
+        </article>
+      </div>
+      <button class="side prev" type="button"><span class="go"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 4l-8 8 8 8"/></svg><i>Prev</i></span><img alt=""><b></b></button>
+      <button class="side next" type="button"><span class="go"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4l8 8-8 8"/></svg><i>Next</i></span><img alt=""><b></b></button>
+      <span class="count" aria-live="polite">1 / 2</span>
     </div>
     <div class="small">
       <article>

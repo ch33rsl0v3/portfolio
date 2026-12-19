@@ -2,24 +2,31 @@
 (() => {
   const reduced = matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-  /* my games: arrows and counter; the track itself is native horizontal scroll */
-  const track = document.querySelector(".slides"), pager = document.querySelector(".pager");
-  if (track && pager) {
-    const slides = [...track.children], n = slides.length, out = pager.querySelector("span");
-    const max = () => track.scrollWidth - track.clientWidth;
-    const now = () => Math.round(track.scrollLeft / (max() || 1) * (n - 1));
-    const go = i => track.scrollTo({ left: ((i + n) % n) / (n - 1) * max(), behavior: reduced ? "auto" : "smooth" });
-    const mark = () => {
-      const i = now(), t = `${i + 1} / ${n}`;
-      if (out.textContent !== t) out.textContent = t;
-      slides.forEach((s, k) => s.classList.toggle("off", k !== i));
+  /* my games: one slide at a time, the neighbours are previews at the edges; swipe works too */
+  const stage = document.querySelector(".stage");
+  if (stage) {
+    const slides = [...stage.querySelectorAll(".slide")], n = slides.length;
+    const prev = stage.querySelector(".prev"), next = stage.querySelector(".next"), out = stage.querySelector(".count");
+    let cur = 0;
+    const fill = (b, s, img) => { b.querySelector("img").src = img; b.querySelector("b").textContent = s.dataset.name; b.setAttribute("aria-label", `${b.querySelector("i").textContent}: ${s.dataset.name}`); };
+    const show = (i, dir) => {
+      cur = (i + n) % n;
+      slides.forEach((s, k) => s.classList.toggle("off", k !== cur));
+      const l = slides[(cur - 1 + n) % n], r = slides[(cur + 1) % n];
+      fill(prev, l, l.dataset.left); fill(next, r, r.dataset.right);
+      out.textContent = `${cur + 1} / ${n}`;
+      if (dir && !reduced) slides[cur].animate({ translate: [`${dir * 90}px 0`, "0 0"] }, { duration: 450, easing: "cubic-bezier(.2, .8, .2, 1)" });
     };
-    const [prev, next] = pager.querySelectorAll("button");
-    prev.addEventListener("click", () => go(now() - 1));
-    next.addEventListener("click", () => go(now() + 1));
-    slides.forEach((s, k) => s.addEventListener("click", () => { if (s.classList.contains("off")) go(k); }));
-    track.addEventListener("scroll", mark, { passive: true });
-    mark();
+    prev.addEventListener("click", () => show(cur - 1, -1));
+    next.addEventListener("click", () => show(cur + 1, 1));
+    let x0, y0;
+    stage.addEventListener("touchstart", e => { x0 = e.touches[0].clientX; y0 = e.touches[0].clientY; }, { passive: true });
+    stage.addEventListener("touchend", e => {
+      const dx = e.changedTouches[0].clientX - x0, dy = e.changedTouches[0].clientY - y0;
+      if (Math.abs(dx) > 50 && Math.abs(dx) > 2 * Math.abs(dy)) dx < 0 ? show(cur + 1, 1) : show(cur - 1, -1);
+    }, { passive: true });
+    stage.classList.add("js");
+    show(0);
   }
 
   /* shipped games: the list unfolds and folds; without JS it is a plain <details> */
@@ -68,5 +75,5 @@
     sync();
   }, { threshold: .15 });
   vids.forEach(v => io.observe(v));
-  if (track) new MutationObserver(sync).observe(track, { subtree: true, attributeFilter: ["class"] });
+  if (stage) new MutationObserver(sync).observe(stage, { subtree: true, attributeFilter: ["class"] });
 })();
