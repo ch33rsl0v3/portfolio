@@ -25,6 +25,12 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
+      # New address for the CSS and JS on every deploy, so browsers never mix a new page with old cached files.
+      - name: Stamp CSS and JS
+        run: |
+          sed -i -E "s#(styles\.css|main\.js)\"#\1?v=${GITHUB_SHA::8}\"#g" site/index.html site/ru/index.html site/404.html
+          grep -c "v=${GITHUB_SHA::8}" site/index.html site/ru/index.html site/404.html
+
       - name: Setup Pages
         uses: actions/configure-pages@v5
 
